@@ -6,7 +6,7 @@
 [![PHP version](https://img.shields.io/packagist/dependency-v/pouya1364/de-plz-laravel/php.svg)](https://packagist.org/packages/pouya1364/de-plz-laravel)
 [![License](https://img.shields.io/packagist/l/pouya1364/de-plz-laravel.svg)](LICENSE)
 
-A Laravel validation rule for German postal codes (Postleitzahlen, PLZ), with an optional check that the PLZ is in a given federal state. Built on [pouya1364/de-plz](https://packagist.org/packages/pouya1364/de-plz).
+A Laravel validation rule for German postal codes (Postleitzahlen, PLZ), with an optional check that the PLZ is in a given federal state. Built on [pouya1364/de-plz](https://github.com/pouya1364/de-plz-php).
 
 ## Installation
 
