@@ -1,5 +1,6 @@
 # de-plz for Laravel
 
+[![CI](https://github.com/pouya1364/de-plz-laravel/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/pouya1364/de-plz-laravel/actions/workflows/ci.yml)
 [![Latest version](https://img.shields.io/packagist/v/pouya1364/de-plz-laravel.svg)](https://packagist.org/packages/pouya1364/de-plz-laravel)
 [![Total downloads](https://img.shields.io/packagist/dt/pouya1364/de-plz-laravel.svg)](https://packagist.org/packages/pouya1364/de-plz-laravel)
 [![PHP version](https://img.shields.io/packagist/dependency-v/pouya1364/de-plz-laravel/php.svg)](https://packagist.org/packages/pouya1364/de-plz-laravel)
